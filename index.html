@@ -289,53 +289,6 @@
   .toast.info{border-left-color:var(--blue)} .toast.info b{color:var(--blue)}
   @keyframes toastIn{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
 
-  /* ---------- sprint board ---------- */
-  .sprint-hero{background:linear-gradient(135deg,#16305A,#2E5C9A);color:#fff;border-radius:13px;
-    padding:18px 20px;margin-bottom:14px;position:relative;overflow:hidden}
-  .sprint-hero::after{content:"";position:absolute;width:250px;height:250px;border-radius:50%;
-    border:1px solid rgba(255,255,255,.12);right:-80px;top:-110px;pointer-events:none}
-  .sprint-hero h1{font-size:23px;margin:0;color:#fff;position:relative}
-  .sprint-hero .goal{font-size:12.5px;color:#D6E3F3;margin-top:5px;position:relative}
-  .sprint-meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:11.5px;color:#D6E3F3;position:relative}
-  .sprint-meta b{color:#fff}
-  .sprint-progress{height:8px;background:rgba(255,255,255,.2);border-radius:99px;margin-top:12px;overflow:hidden;position:relative}
-  .sprint-progress i{display:block;height:100%;background:#9FE3B0;border-radius:99px}
-  .board{display:grid;grid-template-columns:repeat(5,minmax(218px,1fr));gap:11px;overflow-x:auto;padding-bottom:4px}
-  .board-col{background:#F2F6FB;border:1px solid var(--line);border-radius:10px;padding:9px;min-width:218px;min-height:280px}
-  .board-col h3{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#5B6B80;margin:0 0 9px;
-    display:flex;justify-content:space-between;align-items:center}
-  .board-col h3 span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:1px 7px;font-size:10px;color:var(--navy)}
-  .issue-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:8px;cursor:pointer;transition:.15s}
-  .issue-card:hover{box-shadow:0 6px 18px rgba(31,56,100,.1);border-color:#B4C7E7}
-  .issue-top{display:flex;align-items:center;justify-content:space-between;gap:5px}
-  .issue-key{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:10px;font-weight:700;color:var(--blue)}
-  .issue-title{font-size:12px;font-weight:600;color:var(--text);line-height:1.35;margin-top:7px}
-  .issue-meta{display:flex;gap:7px;flex-wrap:wrap;font-size:9.5px;color:var(--muted);margin-top:8px;align-items:center}
-  .issue-meta .sp{background:#EEF4FB;color:var(--navy);border-radius:5px;padding:1px 5px;font-weight:700}
-  .prio{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
-  .prio.high{color:var(--red)} .prio.medium{color:var(--orange)} .prio.low{color:var(--muted)}
-  .branch{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:9px;color:#5B6B80;
-    background:#F7F9FC;border:1px solid var(--line-2);border-radius:4px;padding:3px 5px;margin-top:8px;
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .issue-actions{display:flex;justify-content:space-between;margin-top:8px;border-top:1px solid var(--line-2);padding-top:6px}
-  .issue-actions button{width:26px;height:24px;border:1px solid var(--line);background:#fff;border-radius:5px;color:var(--muted);font-size:12px}
-  .issue-actions button:hover:not(:disabled){border-color:#9DC3E6;color:var(--navy);background:#EEF4FB}
-  .issue-actions button:disabled{opacity:.35;cursor:default}
-  .pr-row{display:flex;align-items:flex-start;gap:9px;padding:9px 0;border-bottom:1px solid var(--line-2);font-size:11.5px}
-  .pr-row:last-child{border:0}
-  .pr-num{font-family:ui-monospace,Consolas,monospace;font-size:10px;color:var(--blue);font-weight:700;flex:none;padding-top:2px}
-  .pr-main{min-width:0;flex:1}
-  .pr-main b{display:block;font-size:11.5px;color:var(--text);line-height:1.35}
-  .pr-main span{display:block;font-size:9.5px;color:var(--muted);font-family:ui-monospace,Consolas,monospace;
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
-  .pr-state{flex:none;font-size:9.5px;font-weight:700;padding:2px 6px;border-radius:5px}
-  .pr-state.merged{background:var(--purple-soft);color:var(--purple)}
-  .pr-state.review{background:var(--yellow-soft);color:var(--yellow)}
-  .pr-state.draft{background:#EEF1F5;color:#5B6B80}
-  .git-note{font-size:10.5px;color:var(--muted);line-height:1.6}
-  .git-note code{font-family:ui-monospace,Consolas,monospace;font-size:9.5px;background:#F2F6FB;padding:1px 4px;border-radius:3px;color:var(--navy)}
-  @media(max-width:720px){.board{grid-template-columns:repeat(5,minmax(200px,1fr))}}
-
   /* ---------- booking calendar ---------- */
   .cal-wrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:11px}
   table.cal{border-collapse:separate;border-spacing:0;min-width:1120px;width:100%}
@@ -359,61 +312,6 @@
   .cal-legend{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:10.5px;color:#5B6B80;margin-top:9px}
   .cal-legend .dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
   .cal-legend .pending{background:var(--yellow)} .cal-legend .confirmed{background:var(--green)} .cal-legend .checked_in{background:var(--blue)}
-
-  /* ---------- plan / gantt ---------- */
-  .plan-tabs{display:flex;gap:4px;background:#F2F6FB;border:1px solid var(--line);border-radius:9px;padding:4px;width:fit-content}
-  .plan-tabs button{height:32px;padding:0 14px;border:0;border-radius:6px;background:transparent;font-size:11.5px;color:#5B6B80;font-weight:600}
-  .plan-tabs button.on{background:#fff;color:var(--navy);box-shadow:0 2px 7px rgba(31,56,100,.08)}
-  .gantt{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
-  .gantt-head{display:grid;grid-template-columns:220px repeat(12,1fr);gap:0;font-size:9px;color:#7F8C9F;
-    text-transform:uppercase;letter-spacing:.05em;padding-bottom:7px;border-bottom:1px solid var(--line-2)}
-  .gantt-head span{text-align:center}
-  .gantt-head span:first-child{text-align:left}
-  .gantt-row{display:grid;grid-template-columns:220px 1fr;align-items:center;border-bottom:1px solid #F4F7FB;min-height:40px}
-  .gantt-row:last-child{border:0}
-  .gantt-label{font-size:11px;color:#34495E;padding-right:10px}
-  .gantt-label b{display:block;color:var(--navy);font-size:11.5px}
-  .gantt-label span{font-size:9px;color:var(--muted)}
-  .gantt-track{display:grid;grid-template-columns:repeat(12,1fr);height:26px;position:relative;
-    background:linear-gradient(to right,#EDF1F6 1px,transparent 1px) 0 0/8.333% 100%}
-  .gantt-bar{height:18px;border-radius:5px;background:#B4C7E7;position:relative;overflow:hidden;align-self:center}
-  .gantt-bar i{display:block;height:100%;background:var(--blue);border-radius:5px}
-  .gantt-bar.done i{background:var(--green)}
-  .gantt-bar.active i{background:var(--orange)}
-  .gantt-bar span{position:absolute;right:5px;top:0;font-size:8px;line-height:18px;color:#fff;font-weight:700}
-  .gantt-today{position:absolute;top:0;bottom:0;width:2px;background:var(--red);opacity:.55;z-index:3}
-  .risk-score{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:24px;border-radius:6px;font-weight:800;font-size:11px}
-  .risk-score.high{background:var(--red-soft);color:var(--red)}
-  .risk-score.medium{background:var(--orange-soft);color:var(--orange)}
-  .risk-score.low{background:var(--green-soft);color:var(--green)}
-  .risk-matrix{display:grid;grid-template-columns:24px repeat(5,1fr);gap:4px;max-width:360px}
-  .risk-matrix div{height:42px;border-radius:5px;background:#F2F6FB;display:grid;place-items:center;font-size:9px;color:#7F8C9F}
-  .risk-matrix .lbl{background:transparent;font-weight:700;color:#5B6B80}
-  .risk-matrix .m1{background:#EAF4E5}.risk-matrix .m2{background:#FBF2D6}.risk-matrix .m3{background:#FBE9DC}.risk-matrix .m4{background:#FBE4E4}
-
-  /* ---------- stays / services / ci ---------- */
-  .pipeline{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-  .pipe-step{flex:1;min-width:118px;background:#F7F9FC;border:1px solid var(--line);border-radius:9px;padding:10px 11px;position:relative}
-  .pipe-step:not(:last-child)::after{content:"›";position:absolute;right:-9px;top:50%;transform:translateY(-50%);
-    color:#B4C7E7;font-size:22px;font-weight:700;z-index:2}
-  .pipe-step .ico{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;margin-bottom:7px}
-  .pipe-step .ico.success{background:var(--green-soft);color:var(--green)}
-  .pipe-step .ico.failure{background:var(--red-soft);color:var(--red)}
-  .pipe-step .ico.running{background:var(--yellow-soft);color:var(--yellow)}
-  .pipe-step .ico.pending{background:#EEF1F5;color:#7F8C9F}
-  .pipe-step b{display:block;font-size:10.5px;color:var(--navy)}
-  .pipe-step span{display:block;font-size:9px;color:var(--muted);margin-top:2px}
-  .ci-hero{background:linear-gradient(135deg,#16305A,#2E5C9A);color:#fff;border-radius:12px;padding:15px 18px;margin-bottom:13px}
-  .ci-hero h2{color:#fff;font-size:21px;margin:0}.ci-hero .sub{color:#D6E3F3;font-size:11.5px;margin-top:4px}
-  .ci-hero .meta{display:flex;gap:15px;flex-wrap:wrap;margin-top:9px;font-size:10.5px;color:#D6E3F3}
-  .ci-hero .meta b{color:#fff}
-  .review-chk{display:flex;flex-direction:column;gap:6px;font-size:11.5px;color:#4A5A6E}
-  .review-chk span{display:flex;gap:7px;align-items:flex-start}
-  .review-chk i{width:15px;height:15px;border-radius:4px;background:var(--green-soft);color:var(--green);
-    display:grid;place-items:center;font-size:9px;flex:none;margin-top:2px}
-  .yaml{background:#F5F7FA;border-left:4px solid var(--blue);border-radius:7px;padding:10px 12px;
-    font-family:ui-monospace,Consolas,monospace;font-size:9.5px;line-height:1.55;color:#26364A;
-    white-space:pre;overflow:auto;max-height:260px}
 
   /* ---------- responsive ---------- */
   @media(max-width:1180px){
@@ -502,7 +400,7 @@
       <div class="login-feat"><span class="tick">✓</span>To'lovlar va moliyaviy hisobotlar</div>
       <div class="login-feat"><span class="tick">✓</span>Rollar va ruxsatlar asosida kirish</div>
     </div>
-    <div class="login-foot">© 2026 HMS · Iskandarov Dilshodbek · 4-mavzu amaliy loyihasi</div>
+    <div class="login-foot">© 2026 HMS · Iskandarov Dilshodbek</div>
   </div>
   <div class="login-right">
     <div class="login-card">
@@ -661,24 +559,6 @@ const ORDER_STATUS = {
   delivered: { label:"Yetkazilgan", cls:"green" },
   cancelled: { label:"Bekor", cls:"red" }
 };
-const COCOMO_MODES = {
-  organic:  { label:"Organic", a:2.4, b:1.05, c:2.5, d:0.38 },
-  semi:     { label:"Semi-detached", a:3.0, b:1.12, c:2.5, d:0.35 },
-  embedded: { label:"Embedded", a:3.6, b:1.20, c:2.5, d:0.32 }
-};
-const ISSUE_STATUS = {
-  backlog:  { label:"Backlog",     cls:"gray" },
-  todo:     { label:"To Do",       cls:"blue" },
-  progress: { label:"In Progress", cls:"orange" },
-  review:   { label:"Review",      cls:"purple" },
-  done:     { label:"Done",        cls:"green" }
-};
-const ISSUE_TYPE = {
-  story: { label:"Story", cls:"blue" },
-  task:  { label:"Task",  cls:"gray" },
-  bug:   { label:"Bug",   cls:"red" }
-};
-const ISSUE_ORDER = ["backlog","todo","progress","review","done"];
 const TRANSITIONS = {
   available:   ["reserved", "cleaning", "maintenance"],
   reserved:    ["available", "occupied"],
@@ -697,16 +577,13 @@ const ABILITIES = {
   manager: ["room.create","room.edit","room.delete","room.status","type.manage",
             "client.create","client.edit","client.sensitive","client.export",
             "booking.create","booking.checkin","booking.checkout","booking.cancel",
-            "payment.create","sprint.manage","plan.manage","stay.checkin","stay.checkout",
-            "service.manage","service.order","ci.run","retro.manage","finance.export"],
+            "payment.create","stay.checkin","stay.checkout",
+            "service.manage","service.order","finance.export"],
   receptionist: ["room.status","client.create","booking.create","booking.edit","booking.confirm","booking.checkin","booking.checkout","booking.cancel","stay.checkin","stay.checkout","service.order"],
   accountant: ["payment.create"]
 };
 const NAV = [
   { id:"dashboard", label:"Dashboard", icon:"grid", roles:["admin","manager","receptionist","accountant"] },
-  { id:"sprint", label:"Sprintlar", icon:"cards", roles:["admin","manager"] },
-  { id:"retro", label:"Retrospektiv", icon:"refresh", roles:["admin","manager"] },
-  { id:"plan", label:"Reja va risklar", icon:"calendar", roles:["admin","manager"] },
   { id:"rooms", label:"Xonalar", icon:"bed", roles:["admin","manager","receptionist"] },
   { id:"room-types", label:"Xona turlari", icon:"layers", roles:["admin","manager"] },
   { id:"clients", label:"Mijozlar", icon:"users", roles:["admin","manager","receptionist"] },
@@ -715,8 +592,6 @@ const NAV = [
   { id:"services", label:"Xizmatlar", icon:"layers", roles:["admin","manager","receptionist"] },
   { id:"payments", label:"To'lovlar", icon:"card", roles:["admin","manager","accountant"] },
   { id:"reports", label:"Hisobotlar", icon:"grid", roles:["admin","manager","accountant"] },
-  { id:"ci", label:"CI/CD", icon:"shield", roles:["admin","manager"] },
-  { id:"final", label:"Yakuniy", icon:"check", roles:["admin","manager"] },
   { id:"users", label:"Foydalanuvchilar", icon:"shield", roles:["admin"] },
   { id:"settings", label:"Sozlamalar", icon:"settings", roles:["admin"] }
 ];
@@ -733,8 +608,6 @@ let roomView = "table";
 let filters = { q:"", type:"", status:"", floor:"", sort:"number" };
 let bookingFilters = { q:"", status:"" };
 let bookingView = "table";
-let finalTab = "readiness";
-let cocomo = { kloc: 14.2, mode: "semi", rate: 8000000 };
 let clientQuery = "";
 let clientFilter = "all";
 let paymentQuery = "";
@@ -746,7 +619,10 @@ function loadDB() {
     if (raw) {
       const data = JSON.parse(raw);
       if (data && [1,2,3,4].includes(data.version)) return migrateDB(data);
-      if (data && data.version === DB_VERSION) return data;
+      if (data && data.version === DB_VERSION) {
+        ["sprints","issues","prs","project","risks","ciRuns","prReviews","retro"].forEach(k => delete data[k]);
+        return data;
+      }
     }
   } catch {}
   return memory.db;
@@ -772,19 +648,11 @@ function migrateDB(d) {
     priceHistory: b.priceHistory || []
   }));
   const fresh = seedDB();
-  d.sprints = d.sprints || fresh.sprints;
-  d.issues = d.issues || fresh.issues;
-  d.prs = d.prs || fresh.prs;
-  d.project = d.project || fresh.project;
-  d.risks = d.risks || fresh.risks;
   d.services = d.services || fresh.services;
   d.stays = d.stays || fresh.stays;
   d.serviceOrders = d.serviceOrders || fresh.serviceOrders;
-  d.ciRuns = d.ciRuns || fresh.ciRuns;
-  d.prReviews = d.prReviews || fresh.prReviews;
   d.invoices = d.invoices || fresh.invoices;
   d.refunds = d.refunds || fresh.refunds;
-  d.retro = d.retro || fresh.retro;
   d.version = DB_VERSION;
   return d;
 }
@@ -898,98 +766,6 @@ function seedDB() {
     { id:"u3", name:"Bekzod Ergashev", email:"reception@hms.uz", password:"reception123", role:"receptionist", active:true },
     { id:"u4", name:"Madina Xolmatova", email:"accountant@hms.uz", password:"account123", role:"accountant", active:true }
   ];
-  const sprints = [
-    { id:"spr3", name:"Sprint 3", goal:"Mijozlar moduli: ro'yxat, karta, qidiruv va maxfiylik",
-      start:day(-3), end:day(10), status:"active", capacity:20 }
-  ];
-  const issues = [
-    { id:"iss101", key:"HMS-101", title:"Mijozlar ro'yxati va qidiruv", type:"story", points:3,
-      status:"done", assignee:"Shahnoza Q.", priority:"high", component:"Frontend",
-      branch:"feature/HMS-101-clients-list", pr:41, labels:["clients","frontend"], sprintId:"spr3", inSprint:true },
-    { id:"iss102", key:"HMS-102", title:"Mijoz kartasi va tahrirlash", type:"story", points:3,
-      status:"done", assignee:"Bekzod E.", priority:"high", component:"Frontend",
-      branch:"feature/HMS-102-client-card", pr:42, labels:["clients","frontend"], sprintId:"spr3", inSprint:true },
-    { id:"iss103", key:"HMS-103", title:"Yangi mijoz qo'shish formasi", type:"story", points:3,
-      status:"done", assignee:"Bekzod E.", priority:"high", component:"Frontend",
-      branch:"feature/HMS-103-client-form", pr:43, labels:["clients","frontend"], sprintId:"spr3", inSprint:true },
-    { id:"iss104", key:"HMS-104", title:"Pasport va ID-karta validatsiyasi", type:"task", points:2,
-      status:"review", assignee:"Dilshod I.", priority:"high", component:"Backend",
-      branch:"feature/HMS-104-doc-validation", pr:44, labels:["clients","backend","validation"], sprintId:"spr3", inSprint:true },
-    { id:"iss105", key:"HMS-105", title:"Takroriy mijozlarni aniqlash", type:"story", points:3,
-      status:"progress", assignee:"Dilshod I.", priority:"high", component:"Backend",
-      branch:"feature/HMS-105-duplicates", pr:null, labels:["clients","backend"], sprintId:"spr3", inSprint:true },
-    { id:"iss106", key:"HMS-106", title:"Mijoz bronlari tarixini ko'rsatish", type:"story", points:2,
-      status:"todo", assignee:"Shahnoza Q.", priority:"medium", component:"Frontend",
-      branch:"feature/HMS-106-client-history", pr:null, labels:["clients","frontend"], sprintId:"spr3", inSprint:true },
-    { id:"iss107", key:"HMS-107", title:"To'lovlar va qarzdorlik ko'rinishi", type:"story", points:2,
-      status:"todo", assignee:"Madina X.", priority:"medium", component:"Frontend",
-      branch:"feature/HMS-107-client-payments", pr:null, labels:["clients","payments"], sprintId:"spr3", inSprint:true },
-    { id:"iss108", key:"HMS-108", title:"Shaxsiy ma'lumotlarni maskalash", type:"task", points:2,
-      status:"review", assignee:"Dilshod I.", priority:"high", component:"Security",
-      branch:"feature/HMS-108-privacy-mask", pr:45, labels:["clients","security"], sprintId:"spr3", inSprint:true },
-    { id:"iss109", key:"HMS-109", title:"Mijozlarni CSV formatida eksport qilish", type:"story", points:3,
-      status:"backlog", assignee:"Shahnoza Q.", priority:"medium", component:"Backend",
-      branch:"feature/HMS-109-clients-export", pr:null, labels:["clients","export"], sprintId:null, inSprint:false },
-    { id:"iss110", key:"HMS-110", title:"Mijozlarni soft delete qilish", type:"task", points:2,
-      status:"backlog", assignee:"Dilshod I.", priority:"low", component:"Backend",
-      branch:"feature/HMS-110-soft-delete", pr:null, labels:["clients","backend"], sprintId:null, inSprint:false },
-    { id:"iss111", key:"HMS-111", title:"Rollar bo'yicha maxfiy maydonlarni cheklash", type:"task", points:3,
-      status:"backlog", assignee:"Dilshod I.", priority:"high", component:"Security",
-      branch:"feature/HMS-111-client-rbac", pr:null, labels:["clients","security"], sprintId:null, inSprint:false },
-    { id:"iss112", key:"HMS-112", title:"Mijozlar moduli uchun avtomatik testlar", type:"task", points:3,
-      status:"backlog", assignee:"Bekzod E.", priority:"medium", component:"QA",
-      branch:"feature/HMS-112-client-tests", pr:null, labels:["clients","tests"], sprintId:null, inSprint:false }
-  ];
-  const prs = [
-    { id:"pr41", number:41, title:"Mijozlar ro'yxati va qidiruv", branch:"feature/HMS-101-clients-list",
-      target:"develop", status:"merged", checks:"4/4", author:"Shahnoza Q.", updated:day(-2) },
-    { id:"pr42", number:42, title:"Mijoz kartasi va tahrirlash", branch:"feature/HMS-102-client-card",
-      target:"develop", status:"merged", checks:"4/4", author:"Bekzod E.", updated:day(-1) },
-    { id:"pr43", number:43, title:"Yangi mijoz formasi", branch:"feature/HMS-103-client-form",
-      target:"develop", status:"merged", checks:"4/4", author:"Bekzod E.", updated:day(-1) },
-    { id:"pr44", number:44, title:"Pasport va ID validatsiyasi", branch:"feature/HMS-104-doc-validation",
-      target:"develop", status:"review", checks:"3/4", author:"Dilshod I.", updated:todayStr() },
-    { id:"pr45", number:45, title:"Maxfiy maydonlarni maskalash", branch:"feature/HMS-108-privacy-mask",
-      target:"develop", status:"review", checks:"2/3", author:"Dilshod I.", updated:todayStr() }
-  ];
-  const project = {
-    name:"HMS loyihasi", start:day(-14), weeks:12,
-    stages:[
-      { id:"st1", name:"Loyiha xartiyasi va reja", start:1, end:2, progress:100, owner:"Dilshod I." },
-      { id:"st2", name:"Arxitektura va autentifikatsiya", start:2, end:4, progress:100, owner:"Dilshod I." },
-      { id:"st3", name:"Xonalar moduli", start:4, end:6, progress:100, owner:"Bekzod E." },
-      { id:"st4", name:"Mijozlar moduli", start:6, end:8, progress:85, owner:"Shahnoza Q." },
-      { id:"st5", name:"Bronlash tizimi", start:8, end:10, progress:45, owner:"Bekzod E." },
-      { id:"st6", name:"Joylashtirish va xizmatlar", start:10, end:11, progress:0, owner:"Shahnoza Q." },
-      { id:"st7", name:"To'lovlar va dashboard", start:11, end:12, progress:0, owner:"Madina X." }
-    ]
-  };
-  const risks = [
-    { id:"risk1", code:"R-01", title:"Mijoz talablari sprint o'rtasida o'zgarishi", category:"Talablar",
-      probability:4, impact:4, mitigation:"Har hafta product owner bilan kelishuv, o'zgarishni faqat keyingi sprintga qabul qilish",
-      owner:"Shahnoza Q.", status:"Ochiq", due:day(7) },
-    { id:"risk2", code:"R-02", title:"Bir xonani ikki marta bron qilish", category:"Texnik",
-      probability:3, impact:5, mitigation:"DB darajasida exclusion constraint, server validatsiyasi va 409 javobi",
-      owner:"Dilshod I.", status:"Ochiq", due:day(5) },
-    { id:"risk3", code:"R-03", title:"Pasport ma'lumotlarining sizib chiqishi", category:"Xavfsizlik",
-      probability:2, impact:5, mitigation:"Maskalash, view_sensitive ruxsati, eksport audit va shifrlash",
-      owner:"Dilshod I.", status:"Kuzatilmoqda", due:day(10) },
-    { id:"risk4", code:"R-04", title:"Sprint hajmining rejadan oshib ketishi", category:"Loyiha",
-      probability:4, impact:3, mitigation:"WIP limit, story ni bo'lish, velocity asosida rejalashtirish",
-      owner:"Shahnoza Q.", status:"Kuzatilmoqda", due:day(3) },
-    { id:"risk5", code:"R-05", title:"CI yoki test muhitining beqarorligi", category:"Infratuzilma",
-      probability:3, impact:3, mitigation:"Docker Compose, test konteynerlari, cache va retry siyosati",
-      owner:"Bekzod E.", status:"Ochiq", due:day(12) },
-    { id:"risk6", code:"R-06", title:"Sana va vaqt zonasi xatosi", category:"Texnik",
-      probability:3, impact:4, mitigation:"UTC saqlash, Asia/Tashkent ga ko'rsatish, chegaraviy testlar",
-      owner:"Dilshod I.", status:"Ochiq", due:day(9) },
-    { id:"risk7", code:"R-07", title:"To'lov integratsiyasining kechikishi", category:"Tashqi",
-      probability:2, impact:4, mitigation:"Payme/Click bilan erta kelishuv, mock provayder va zaxira reja",
-      owner:"Madina X.", status:"Kuzatilmoqda", due:day(20) },
-    { id:"risk8", code:"R-08", title:"Jamoa a'zosining kasalligi yoki ta'tili", category:"Resurs",
-      probability:2, impact:3, mitigation:"Bilim almashish, juftlik dasturlash, vazifalarni qayta taqsimlash",
-      owner:"Shahnoza Q.", status:"Yopilgan", due:day(-1) }
-  ];
   const services = [
     { id:"svc_breakfast", name:"Nonushta", category:"Ovqatlanish", price:45000, unit:"kishi/kun", active:true },
     { id:"svc_restaurant", name:"Restoran", category:"Ovqatlanish", price:80000, unit:"buyurtma", active:true },
@@ -1018,32 +794,6 @@ function seedDB() {
     { id:"so3", stayId:"stay3", serviceId:"svc_laundry", quantity:3, unitPrice:25000, total:75000,
       orderedAt:day(-2)+"T10:15", status:"delivered", createdBy:"Bekzod E.", notes:"" }
   ];
-  const ciRuns = [
-    { id:"run1", number:128, branch:"develop", commit:"a1b2c3d", status:"success",
-      started:t+"T10:12", duration:"2m 34s",
-      jobs:[
-        { name:"checkout", status:"success", duration:"5s" },
-        { name:"setup .NET", status:"success", duration:"12s" },
-        { name:"restore", status:"success", duration:"18s" },
-        { name:"build", status:"success", duration:"42s" },
-        { name:"test", status:"success", duration:"51s" },
-        { name:"lint", status:"success", duration:"14s" },
-        { name:"security", status:"success", duration:"21s" },
-        { name:"deploy", status:"success", duration:"—" }
-      ] },
-    { id:"run2", number:127, branch:"feature/HMS-201-checkin", commit:"f9c2b1a", status:"success",
-      started:day(-1)+"T16:40", duration:"2m 41s", jobs:[] },
-    { id:"run3", number:126, branch:"main", commit:"3d7e8a0", status:"failure",
-      started:day(-2)+"T11:05", duration:"1m 58s", jobs:[] }
-  ];
-  const prReviews = [
-    { number:46, title:"HMS-201: Check-in va stay yozuvi", branch:"feature/HMS-201-checkin",
-      author:"Bekzod E.", reviewer:"Dilshod I.", status:"approved", comments:4, checks:"6/6", updated:todayStr() },
-    { number:47, title:"HMS-202: Qo'shimcha xizmat buyurtmalari", branch:"feature/HMS-202-services",
-      author:"Shahnoza Q.", reviewer:"Dilshod I.", status:"changes", comments:7, checks:"5/6", updated:todayStr() },
-    { number:48, title:"HMS-203: Check-out va hisob-kitob", branch:"feature/HMS-203-checkout",
-      author:"Dilshod I.", reviewer:"Shahnoza Q.", status:"review", comments:2, checks:"4/6", updated:todayStr() }
-  ];
   const invoices = [
     { id:"inv1", number:"INV-2026-001", stayId:"stay1", bookingId:"b1", customerId:"c1",
       issueDate:day(-1), dueDate:day(1), status:"partial", tax:0, discount:0,
@@ -1065,38 +815,8 @@ function seedDB() {
       ] }
   ];
   const refunds = [];
-  const retro = {
-    sprintName:"Sprint 3 · Mijozlar moduli", planned:20, completed:20,
-    days:[
-      { day:0, ideal:20, actual:20 }, { day:1, ideal:18, actual:19 },
-      { day:2, ideal:16, actual:18 }, { day:3, ideal:14, actual:18 },
-      { day:4, ideal:12, actual:15 }, { day:5, ideal:10, actual:13 },
-      { day:6, ideal:8,  actual:13 }, { day:7, ideal:6,  actual:10 },
-      { day:8, ideal:4,  actual:7 },  { day:9, ideal:2,  actual:4 },
-      { day:10, ideal:0, actual:0 }
-    ],
-    well:[
-      "PR lar kichik bo'ldi, review 24 soat ichida yakunlandi",
-      "CI pipeline barqaror ishladi va xatoni erta ko'rsatdi",
-      "Kunlik stand-up 15 daqiqada o'tdi",
-      "Mijozlar moduli bo'yicha testlar 82% qamrovga yetdi"
-    ],
-    problems:[
-      "Sprint o'rtasida 3 point hajm qo'shildi, burndown yuqoriga sakradi",
-      "PostgreSQL testlari ikki marta beqaror o'tdi",
-      "Check-out hisobida xizmat summasi tushib qoldi (PR #47)",
-      "Hujjatlar sprint oxiriga qoldirildi"
-    ],
-    actions:[
-      { id:"act1", title:"Scope freeze: sprint o'rtasida yangi story qabul qilmaslik", owner:"Shahnoza Q.", due:day(7), status:"Ochiq" },
-      { id:"act2", title:"PostgreSQL healthcheck va test izolyatsiyasini tuzatish", owner:"Bekzod E.", due:day(3), status:"Ochiq" },
-      { id:"act3", title:"Check-out hisobi uchun qo'shimcha test yozish", owner:"Dilshod I.", due:day(5), status:"Bajarildi" },
-      { id:"act4", title:"PR ni 24 soat ichida review qilish qoidasi", owner:"Jamoa", due:day(10), status:"Ochiq" }
-    ]
-  };
   return { version:DB_VERSION, roomTypes:types, amenities, rooms, clients, bookings, payments, users,
-    sprints, issues, prs, project, risks, services, stays, serviceOrders, ciRuns, prReviews,
-    invoices, refunds, retro, activity:[] };
+    services, stays, serviceOrders, invoices, refunds, activity:[] };
 }
 
 /* =========================================================
@@ -1329,8 +1049,6 @@ function render() {
   const view = $("#view");
   const map = {
     dashboard: renderDashboard,
-    sprint: renderSprint,
-    plan: renderPlan,
     rooms: renderRooms,
     "room-types": renderRoomTypes,
     clients: renderClients,
@@ -1339,9 +1057,6 @@ function render() {
     services: renderServices,
     payments: renderPayments,
     reports: renderReports,
-    retro: renderRetro,
-    ci: renderCI,
-    final: renderFinal,
     users: renderUsers,
     settings: renderSettings
   };
@@ -1468,8 +1183,6 @@ function renderDashboard() {
     <div class="panel">
       <div class="panel-head"><h2>Tezkor amallar</h2></div>
       <div class="quick">
-        ${can("sprint.manage") ? `<button data-nav="sprint"><span class="qico">${icon("cards",16)}</span><span><b>Sprint doskasi</b><br><span class="muted small">Backlog va PR holati</span></span></button>` : ""}
-        ${can("plan.manage") ? `<button data-nav="plan"><span class="qico">${icon("calendar",16)}</span><span><b>Reja va risklar</b><br><span class="muted small">Gantt va risk registri</span></span></button>` : ""}
         ${can("stay.checkin") ? `<button data-action="stay-checkin"><span class="qico">${icon("building",16)}</span><span><b>Check-in</b><br><span class="muted small">Mehmonni joylashtirish</span></span></button>` : ""}
         ${can("service.order") ? `<button data-action="order-add"><span class="qico">${icon("layers",16)}</span><span><b>Xizmat qo'shish</b><br><span class="muted small">Buyurtma yaratish</span></span></button>` : ""}
         ${can("booking.create") ? `<button data-action="booking-add"><span class="qico">${icon("calendar",16)}</span><span><b>Yangi bron</b><br><span class="muted small">Mijoz va xonani tanlash</span></span></button>` : ""}
@@ -1481,264 +1194,6 @@ function renderDashboard() {
       <div class="small muted">Bugungi sana: <b style="color:var(--text)">${todayLabel()}</b></div>
     </div>
   </div>`;
-}
-
-/* =========================================================
-   SPRINT / JIRA BOARD
-   ========================================================= */
-function activeSprint() {
-  return (db.sprints || []).find(s => s.status === "active") || (db.sprints || [])[0] || null;
-}
-function sprintIssues() { return (db.issues || []).filter(i => i.inSprint); }
-function issuePoints(arr) { return arr.reduce((s, i) => s + Number(i.points || 0), 0); }
-function nextIssueKey() {
-  let max = 100;
-  (db.issues || []).forEach(i => {
-    const m = String(i.key || "").match(/(\d+)$/);
-    if (m) max = Math.max(max, Number(m[1]));
-  });
-  return "HMS-" + (max + 1);
-}
-function issueCard(i) {
-  const t = ISSUE_TYPE[i.type] || ISSUE_TYPE.story;
-  const idx = ISSUE_ORDER.indexOf(i.status);
-  return `<article class="issue-card" data-action="issue-open" data-id="${i.id}">
-    <div class="issue-top"><span class="issue-key">${esc(i.key)}</span><span class="chip ${t.cls}">${t.label}</span></div>
-    <div class="issue-title">${esc(i.title)}</div>
-    <div class="issue-meta"><span class="sp">${i.points} SP</span><span>${esc(i.assignee || "—")}</span><span class="prio ${i.priority || "medium"}">${esc(i.priority || "medium")}</span></div>
-    ${i.branch ? `<div class="branch" title="${esc(i.branch)}">${esc(i.branch)}</div>` : ""}
-    <div class="issue-actions">
-      <button type="button" data-action="issue-move-left" data-id="${i.id}" ${idx<=0?"disabled":""} title="Chapga">←</button>
-      <button type="button" data-action="issue-move-right" data-id="${i.id}" ${idx>=ISSUE_ORDER.length-1?"disabled":""} title="O'ngga">→</button>
-    </div>
-  </article>`;
-}
-function renderSprint() {
-  const s = activeSprint();
-  if (!s) return `<div class="panel"><div class="empty"><b>Sprint topilmadi</b>Yangi sprint yaratish uchun sozlamalarni tekshiring.</div></div>`;
-  const all = db.issues || [];
-  const inSprint = all.filter(i => i.inSprint);
-  const total = issuePoints(inSprint);
-  const done = issuePoints(inSprint.filter(i => i.status === "done"));
-  const progress = total ? Math.round(done / total * 100) : 0;
-  const daysLeft = Math.max(0, nights(todayStr(), s.end));
-  const prs = db.prs || [];
-  return `
-  <div class="sprint-hero">
-    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;position:relative">
-      <div><h1>${esc(s.name)} · Mijozlar moduli</h1><div class="goal">${esc(s.goal)}</div></div>
-      ${can("sprint.manage") ? `<button class="btn" style="background:#fff;color:var(--navy)" data-action="issue-add">${icon("plus",15)} Yangi issue</button>` : ""}
-    </div>
-    <div class="sprint-meta">
-      <span>${icon("calendar",14)} ${fmtDate(s.start)} – ${fmtDate(s.end)}</span>
-      <span>${icon("clock",14)} <b>${daysLeft}</b> kun qoldi</span>
-      <span>${icon("cards",14)} <b>${inSprint.length}</b> issue</span>
-      <span>${icon("check",14)} <b>${done}/${total}</b> story point</span>
-    </div>
-    <div class="sprint-progress"><i style="width:${progress}%"></i></div>
-  </div>
-
-  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
-    <div class="stat"><div class="label">Sprint hajmi</div><div class="value">${total}</div><div class="hint">story point</div></div>
-    <div class="stat green"><div class="label">Bajarildi</div><div class="value">${done}</div><div class="hint">${progress}% progress</div></div>
-    <div class="stat orange"><div class="label">Jarayonda</div><div class="value">${inSprint.filter(i => ["progress","review"].includes(i.status)).length}</div><div class="hint">progress + review</div></div>
-    <div class="stat purple"><div class="label">Backlog</div><div class="value">${all.filter(i => i.status === "backlog").length}</div><div class="hint">keyingi sprint uchun</div></div>
-  </div>
-
-  <div class="board">
-    ${ISSUE_ORDER.map(st => {
-      const items = all.filter(i => i.status === st);
-      const pts = issuePoints(items);
-      return `<section class="board-col">
-        <h3>${ISSUE_STATUS[st].label}<span>${items.length} · ${pts} SP</span></h3>
-        ${items.length ? items.map(issueCard).join("") : `<div class="small muted" style="padding:10px 2px">Bo'sh</div>`}
-      </section>`;
-    }).join("")}
-  </div>
-
-  <div class="dash-grid two" style="margin-top:14px">
-    <div class="panel">
-      <div class="panel-head"><h2>Pull Request lar</h2><span class="hint">develop → merge</span></div>
-      ${prs.map(p => `<div class="pr-row"><div class="pr-num">#${p.number}</div><div class="pr-main"><b>${esc(p.title)}</b><span>${esc(p.branch)} → ${esc(p.target)} · ${esc(p.author)}</span></div><div class="pr-state ${p.status}">${p.status === "merged" ? "Merged" : p.status === "review" ? "Review" : "Draft"}</div></div>`).join("")}
-    </div>
-    <div class="panel">
-      <div class="panel-head"><h2>Git qoidalari</h2><span class="hint">branch + PR</span></div>
-      <div class="git-note">
-        <p style="margin:0 0 7px">Branch nomi issue kaliti bilan boshlanadi: <code>feature/HMS-101-clients-list</code></p>
-        <p style="margin:0 0 7px">Commit formati: <code>feat(clients): mijozlar ro'yxati</code></p>
-        <p style="margin:0 0 7px">PR faqat <code>develop</code> ga ochiladi, kamida 1 review va CI 4/4 bo'lishi shart.</p>
-        <p style="margin:0">Merge: <b>Squash and merge</b>; release va hotfix uchun alohida branch.</p>
-      </div>
-    </div>
-  </div>`;
-}
-function moveIssue(id, dir) {
-  const i = (db.issues || []).find(x => x.id === id); if (!i) return;
-  const idx = ISSUE_ORDER.indexOf(i.status);
-  const next = ISSUE_ORDER[idx + dir];
-  if (!next) return;
-  i.status = next;
-  const s = activeSprint();
-  if (next === "backlog") { i.inSprint = false; i.sprintId = null; }
-  else { i.inSprint = true; i.sprintId = s ? s.id : null; }
-  log("ISSUE_MOVED", `${i.key}: ${ISSUE_STATUS[next].label}`);
-  saveDB(); render();
-  toast("Issue yangilandi", `${i.key} → ${ISSUE_STATUS[next].label}`);
-}
-function openIssueModal(id) {
-  if (!can("sprint.manage")) return;
-  const i = id ? (db.issues || []).find(x => x.id === id) : null;
-  const assignees = ["Shahnoza Q.","Bekzod E.","Dilshod I.","Madina X."];
-  const components = ["Frontend","Backend","Security","QA"];
-  openModal(`
-    ${modalHead(i ? i.key + " ni tahrirlash" : "Yangi issue", "Jira kartochkasi: story, task yoki bug")}
-    <form data-form="issue" data-id="${i ? i.id : ""}">
-      <div class="modal-body">
-        <div class="form-grid">
-          <div class="field full"><label>Sarlavha <span class="req">*</span></label><input class="input" name="title" value="${i?esc(i.title):""}" placeholder="Mijozlar bo'yicha..." required></div>
-          <div class="field"><label>Turi</label><select class="input" name="type">${Object.entries(ISSUE_TYPE).map(([k,v]) => `<option value="${k}" ${i && i.type===k?"selected":""}>${v.label}</option>`).join("")}</select></div>
-          <div class="field"><label>Story point</label><select class="input" name="points">${[1,2,3,5,8,13].map(p => `<option value="${p}" ${i && i.points===p?"selected":""}>${p}</option>`).join("")}</select></div>
-          <div class="field"><label>Holat</label><select class="input" name="status">${ISSUE_ORDER.map(st => `<option value="${st}" ${i && i.status===st?"selected":""}>${ISSUE_STATUS[st].label}</option>`).join("")}</select></div>
-          <div class="field"><label>Mas'ul</label><select class="input" name="assignee">${assignees.map(a => `<option ${i && i.assignee===a?"selected":""}>${a}</option>`).join("")}</select></div>
-          <div class="field"><label>Prioritet</label><select class="input" name="priority">${["high","medium","low"].map(p => `<option value="${p}" ${i && i.priority===p?"selected":""}>${p}</option>`).join("")}</select></div>
-          <div class="field"><label>Komponent</label><select class="input" name="component">${components.map(c => `<option ${i && i.component===c?"selected":""}>${c}</option>`).join("")}</select></div>
-          <div class="field full"><label>Branch</label><input class="input" name="branch" value="${i?esc(i.branch||""):""}" placeholder="feature/HMS-113-..."></div>
-          <div class="field full"><label>Label lar</label><input class="input" name="labels" value="${i?esc((i.labels||[]).join(", ")):""}" placeholder="clients, backend"></div>
-          <div class="field full"><label class="chk" style="width:fit-content"><input type="checkbox" name="inSprint" ${!i || i.inSprint?"checked":""}> Sprintga kiritilgan</label></div>
-        </div>
-      </div>
-      ${modalFoot(i ? "Saqlash" : "Issue yaratish")}
-    </form>`, "wide");
-}
-function saveIssue(form) {
-  const f = new FormData(form); const id = form.dataset.id;
-  const title = String(f.get("title") || "").trim();
-  const points = Number(f.get("points"));
-  const inSprint = f.get("inSprint") === "on";
-  let status = f.get("status");
-  if (!inSprint) status = "backlog";
-  if (!title) return toast("Xato", "Sarlavhani kiriting.", "error");
-  if (![1,2,3,5,8,13].includes(points)) return toast("Xato", "Story point noto'g'ri.", "error");
-  const data = {
-    title, type:f.get("type"), points, status, inSprint,
-    assignee:f.get("assignee"), priority:f.get("priority"), component:f.get("component"),
-    branch:String(f.get("branch") || "").trim(),
-    labels:String(f.get("labels") || "").split(",").map(x => x.trim()).filter(Boolean)
-  };
-  const s = activeSprint();
-  if (id) {
-    const i = db.issues.find(x => x.id === id);
-    Object.assign(i, data);
-    i.sprintId = inSprint && s ? s.id : null;
-    log("ISSUE_UPDATED", `${i.key} tahrirlandi`);
-    toast("Saqlandi", `${i.key} yangilandi.`);
-  } else {
-    const key = nextIssueKey();
-    db.issues.push({ id:uid("iss"), key, ...data, pr:null, sprintId:inSprint && s ? s.id : null });
-    log("ISSUE_CREATED", `${key} yaratildi`);
-    toast("Issue yaratildi", key);
-  }
-  saveDB(); closeModal(); render();
-}
-
-/* =========================================================
-   PLAN / GANTT / RISKS
-   ========================================================= */
-function riskLevel(score) { return score >= 15 ? "high" : score >= 8 ? "medium" : "low"; }
-function riskLabel(score) { return score >= 15 ? "Yuqori" : score >= 8 ? "O'rtacha" : "Past"; }
-function renderPlan() {
-  const p = db.project || { stages:[], weeks:12 };
-  const risks = db.risks || [];
-  const avg = p.stages.length ? Math.round(p.stages.reduce((s,x)=>s+x.progress,0)/p.stages.length) : 0;
-  const high = risks.filter(r => r.probability*r.impact >= 15).length;
-  const open = risks.filter(r => r.status !== "Yopilgan").length;
-  return `
-  <div class="page-head">
-    <div><h1>Reja va risklar</h1><div class="sub">Loyiha Gantt diagrammasi va risk registri</div></div>
-    <div class="head-actions">
-      ${can("plan.manage") ? `<button class="btn btn-primary" data-action="risk-add">${icon("plus",16)} Yangi risk</button>` : ""}
-    </div>
-  </div>
-  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
-    <div class="stat"><div class="label">Loyiha davomiyligi</div><div class="value">${p.weeks}</div><div class="hint">hafta</div></div>
-    <div class="stat green"><div class="label">O'rtacha bajarilish</div><div class="value">${avg}%</div><div class="hint">${p.stages.filter(s=>s.progress===100).length} bosqich yakunlangan</div></div>
-    <div class="stat orange"><div class="label">Yuqori risklar</div><div class="value">${high}</div><div class="hint">ball ≥ 15</div></div>
-    <div class="stat red"><div class="label">Ochiq risklar</div><div class="value">${open}</div><div class="hint">kuzatuv talab qiladi</div></div>
-  </div>
-  <div class="gantt">
-    <div class="panel-head" style="margin-bottom:10px"><h2>Loyiha Gantt diagrammasi</h2><span class="hint">1 hafta = 1 ustun · jami ${p.weeks} hafta</span></div>
-    <div class="gantt-head"><span>Bosqich</span>${Array.from({length:p.weeks},(_,i)=>`<span>W${i+1}</span>`).join("")}</div>
-    ${p.stages.map(st => {
-      const cls = st.progress===100 ? "done" : st.progress>0 ? "active" : "";
-      return `<div class="gantt-row"><div class="gantt-label"><b>${esc(st.name)}</b><span>${esc(st.owner)} · ${st.progress}%</span></div>
-        <div class="gantt-track"><div class="gantt-bar ${cls}" style="grid-column:${st.start} / ${st.end}"><i style="width:${st.progress}%"></i><span>${st.progress>20?st.progress+"%":""}</span></div></div></div>`;
-    }).join("")}
-    <div class="gantt-legend" style="display:flex;gap:14px;font-size:10px;color:#7F8C9F;margin-top:10px;flex-wrap:wrap">
-      <span><i style="display:inline-block;width:10px;height:10px;background:var(--green);border-radius:2px;margin-right:4px"></i>Yakunlangan</span>
-      <span><i style="display:inline-block;width:10px;height:10px;background:var(--orange);border-radius:2px;margin-right:4px"></i>Jarayonda</span>
-      <span><i style="display:inline-block;width:10px;height:10px;background:#B4C7E7;border-radius:2px;margin-right:4px"></i>Rejalashtirilgan</span>
-      <span><i style="display:inline-block;width:2px;height:10px;background:var(--red);margin-right:4px"></i>Joriy hafta</span>
-    </div>
-  </div>
-
-  <div class="panel" style="margin-top:14px">
-    <div class="panel-head"><h2>Risk registri</h2><span class="hint">${risks.length} ta risk · ehtimol × ta'sir</span></div>
-    <div class="table-wrap" style="border:0">
-      <table class="data" style="min-width:980px">
-        <thead><tr><th>Kod</th><th>Risk</th><th>Ehtimol</th><th>Ta'sir</th><th>Ball</th><th>Daraja</th><th>Mas'ul</th><th>Holat</th><th>Amal</th></tr></thead>
-        <tbody>${risks.map(r => {
-          const score = r.probability * r.impact, lvl = riskLevel(score);
-          return `<tr><td class="cell-main">${esc(r.code)}</td>
-            <td><div class="cell-main" style="font-size:12px">${esc(r.title)}</div><div class="cell-sub">${esc(r.category)} · ${esc(r.mitigation)}</div></td>
-            <td>${r.probability}/5</td><td>${r.impact}/5</td>
-            <td><span class="risk-score ${lvl}">${score}</span></td>
-            <td><span class="chip ${lvl==="high"?"red":lvl==="medium"?"orange":"green"}">${riskLabel(score)}</span></td>
-            <td>${esc(r.owner)}</td><td><span class="chip ${r.status==="Yopilgan"?"gray":r.status==="Kuzatilmoqda"?"blue":"yellow"}">${esc(r.status)}</span></td>
-            <td><div class="actions">${can("plan.manage") ? `<button class="icon-btn" title="Tahrirlash" data-action="risk-edit" data-id="${r.id}">${icon("edit",15)}</button>` : ""}</div></td></tr>`;
-        }).join("")}</tbody>
-      </table>
-    </div>
-  </div>`;
-}
-function openRiskModal(id) {
-  const r = id ? (db.risks || []).find(x => x.id === id) : null;
-  openModal(`
-    ${modalHead(r ? "Riskni tahrirlash" : "Yangi risk", "Ehtimol va ta'sir 1–5 ball")}
-    <form data-form="risk" data-id="${r ? r.id : ""}">
-      <div class="modal-body">
-        <div class="form-grid">
-          <div class="field full"><label>Risk sarlavhasi <span class="req">*</span></label><input class="input" name="title" value="${r?esc(r.title):""}" required></div>
-          <div class="field"><label>Kategoriya</label><input class="input" name="category" value="${r?esc(r.category):"Loyiha"}"></div>
-          <div class="field"><label>Mas'ul</label><input class="input" name="owner" value="${r?esc(r.owner):currentUser.name}"></div>
-          <div class="field"><label>Ehtimol (1–5)</label><input class="input" name="probability" type="number" min="1" max="5" value="${r?r.probability:3}" required></div>
-          <div class="field"><label>Ta'sir (1–5)</label><input class="input" name="impact" type="number" min="1" max="5" value="${r?r.impact:3}" required></div>
-          <div class="field"><label>Holat</label><select class="input" name="status">${["Ochiq","Kuzatilmoqda","Yopilgan"].map(x=>`<option ${r&&r.status===x?"selected":""}>${x}</option>`).join("")}</select></div>
-          <div class="field"><label>Muddat</label><input class="input" name="due" type="date" value="${r?r.due:addDays(7)}"></div>
-          <div class="field full"><label>Kamaytirish chorasi</label><textarea class="input" name="mitigation">${r?esc(r.mitigation):""}</textarea></div>
-        </div>
-      </div>
-      ${modalFoot(r ? "Saqlash" : "Risk qo'shish")}
-    </form>`, "wide");
-}
-function saveRisk(form) {
-  const f = new FormData(form), id = form.dataset.id;
-  const title = String(f.get("title") || "").trim();
-  const probability = Number(f.get("probability")), impact = Number(f.get("impact"));
-  if (!title) return toast("Xato", "Risk sarlavhasini kiriting.", "error");
-  if (probability < 1 || probability > 5 || impact < 1 || impact > 5) return toast("Xato", "Ballar 1–5 oralig'ida bo'lsin.", "error");
-  const data = { title, category:String(f.get("category")||"").trim(), owner:String(f.get("owner")||"").trim(),
-    probability, impact, mitigation:String(f.get("mitigation")||"").trim(), status:f.get("status"),
-    due:String(f.get("due")||"") };
-  if (id) {
-    const r = db.risks.find(x => x.id === id); Object.assign(r, data);
-    log("RISK_UPDATED", `${r.code} tahrirlandi`); toast("Saqlandi", "Risk yangilandi.");
-  } else {
-    let max = 0;
-    (db.risks||[]).forEach(r => { const m = String(r.code).match(/(\d+)/); if (m) max = Math.max(max, +m[1]); });
-    db.risks.push({ id:uid("risk"), code:"R-" + String(max+1).padStart(2,"0"), ...data });
-    log("RISK_CREATED", title); toast("Qo'shildi", "Yangi risk registrga kiritildi.");
-  }
-  saveDB(); closeModal(); render();
 }
 
 /* =========================================================
@@ -2059,331 +1514,6 @@ function saveServiceOrder(form) {
     createdBy:currentUser.name, notes:String(f.get("notes")||"").trim() });
   log("SERVICE_ORDER", `${st.code} · ${sv.name} × ${qty}`);
   saveDB(); closeModal(); render(); toast("Buyurtma qo'shildi", `${sv.name} × ${qty} · ${money(sv.price*qty)}`);
-}
-
-/* =========================================================
-   CI / CODE REVIEW
-   ========================================================= */
-function ciChip(status) {
-  if (status === "success") return `<span class="chip green"><span class="dot"></span>Success</span>`;
-  if (status === "failure") return `<span class="chip red"><span class="dot"></span>Failure</span>`;
-  if (status === "running") return `<span class="chip yellow"><span class="dot"></span>Running</span>`;
-  return `<span class="chip gray">Pending</span>`;
-}
-function setOrderStatus(id, status) {
-  const o = (db.serviceOrders || []).find(x => x.id === id); if (!o) return;
-  o.status = status; log("SERVICE_ORDER_STATUS", `${id}: ${status}`);
-  saveDB(); render(); toast("Buyurtma", status === "delivered" ? "Yetkazilgan deb belgilandi." : "Bekor qilindi.");
-}
-function renderCI() {
-  const runs = db.ciRuns || [];
-  const run = runs[0];
-  const prs = db.prReviews || [];
-  const success = runs.filter(r=>r.status==="success").length;
-  const rate = runs.length ? Math.round(success/runs.length*100) : 0;
-  const jobs = run?.jobs?.length ? run.jobs : [
-    {name:"checkout",status:"pending",duration:"—"},{name:"setup",status:"pending",duration:"—"},
-    {name:"restore",status:"pending",duration:"—"},{name:"build",status:"pending",duration:"—"},
-    {name:"test",status:"pending",duration:"—"},{name:"lint",status:"pending",duration:"—"},
-    {name:"security",status:"pending",duration:"—"},{name:"deploy",status:"pending",duration:"—"}
-  ];
-  return `
-  <div class="page-head">
-    <div><h1>CI/CD va Code Review</h1><div class="sub">GitHub Actions pipeline, PR tekshiruvi va branch himoyasi</div></div>
-    <div class="head-actions">${can("ci.run") ? `<button class="btn btn-primary" data-action="ci-run">${icon("refresh",16)} CI ishga tushirish</button>` : ""}</div>
-  </div>
-  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
-    <div class="stat green"><div class="label">Oxirgi run</div><div class="value" style="font-size:18px">#${run?run.number:"—"}</div><div class="hint">${run?ciChip(run.status):"—"}</div></div>
-    <div class="stat"><div class="label">Muvaffaqiyat</div><div class="value">${rate}%</div><div class="hint">${success}/${runs.length} run</div></div>
-    <div class="stat orange"><div class="label">Ochiq PR</div><div class="value">${prs.filter(p=>p.status!=="approved").length}</div><div class="hint">review kutayotgan</div></div>
-    <div class="stat purple"><div class="label">Davomiylik</div><div class="value" style="font-size:18px">${run?run.duration:"—"}</div><div class="hint">oxirgi pipeline</div></div>
-  </div>
-  <div class="ci-hero">
-    <h2>GitHub Actions · ${run?esc(run.branch):"—"}</h2>
-    <div class="sub">Commit ${run?esc(run.commit):"—"} · ${run?fmtDateTime(run.started):"—"}</div>
-    <div class="meta"><span>${run?ciChip(run.status):""}</span><span>${icon("clock",13)} ${run?run.duration:"—"}</span><span>${icon("shield",13)} Branch protection faol</span></div>
-  </div>
-  <div class="panel">
-    <div class="panel-head"><h2>Pipeline bosqichlari</h2><span class="hint">checkout → setup → restore → build → test → lint → security → deploy</span></div>
-    <div class="pipeline">
-      ${jobs.map(j=>`<div class="pipe-step"><div class="ico ${j.status}">${j.status==="success"?"✓":j.status==="failure"?"✕":j.status==="running"?"•":"·"}</div><b>${esc(j.name)}</b><span>${esc(j.duration||"—")}</span></div>`).join("")}
-    </div>
-  </div>
-  <div class="dash-grid two" style="margin-top:14px">
-    <div class="panel">
-      <div class="panel-head"><h2>Pull Request review</h2><span class="hint">${prs.length} ta PR</span></div>
-      <div class="table-wrap" style="border:0"><table class="data" style="min-width:620px">
-        <thead><tr><th>PR</th><th>Sarlavha</th><th>Muallif</th><th>Review</th><th>Check</th><th>Holat</th></tr></thead>
-        <tbody>${prs.map(p=>`<tr><td class="cell-main">#${p.number}</td><td><div class="cell-main" style="font-size:11.5px">${esc(p.title)}</div><div class="cell-sub">${esc(p.branch)}</div></td><td>${esc(p.author)}</td><td>${esc(p.reviewer)}</td><td>${esc(p.checks)}</td><td>${p.status==="approved"?`<span class="chip green">Tasdiqlangan</span>`:p.status==="changes"?`<span class="chip red">O'zgartirish</span>`:`<span class="chip yellow">Review</span>`}</td></tr>`).join("")}</tbody>
-      </table></div>
-    </div>
-    <div class="panel">
-      <div class="panel-head"><h2>Code review checklist</h2><span class="hint">PR #46</span></div>
-      <div class="review-chk">
-        <span><i>✓</i>Acceptance criteria va testlar tekshirilgan</span>
-        <span><i>✓</i>Validatsiya va chekka holatlar qamrab olingan</span>
-        <span><i>✓</i>Maxfiy ma'lumotlar maskalangan</span>
-        <span><i>✓</i>Yangi testlar va migratsiyalar qo'shilgan</span>
-        <span><i>✓</i>CI 6/6 yashil, konfliktlar yo'q</span>
-        <span><i>✓</i>Branch protection va 1 review bajarilgan</span>
-      </div>
-    </div>
-  </div>
-  <div class="dash-grid two" style="margin-top:14px">
-    <div class="panel">
-      <div class="panel-head"><h2>Branch protection</h2><span class="hint">main + develop</span></div>
-      <div class="stat-line"><span>Pull Request talabi</span><b>Yoqilgan</b></div>
-      <div class="stat-line"><span>Kamida review</span><b>1 ta</b></div>
-      <div class="stat-line"><span>Majburiy check lar</span><b>build, test, lint, security</b></div>
-      <div class="stat-line"><span>Konfliktlar hal qilinishi</span><b>Majburiy</b></div>
-      <div class="stat-line"><span>Adminlar ham qoidaga bo'ysunadi</span><b>Ha</b></div>
-    </div>
-    <div class="panel">
-      <div class="panel-head"><h2>Workflow namunasi</h2><span class="hint">.github/workflows/ci.yml</span></div>
-      <div class="yaml">name: ci
-on:
-  pull_request:
-    branches: [develop, main]
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
-        with: { dotnet-version: '8.0.x' }
-      - run: dotnet restore
-      - run: dotnet build --no-restore
-      - run: dotnet test --no-build
-      - run: dotnet format --verify-no-changes</div>
-    </div>
-  </div>`;
-}
-function runPipeline() {
-  if (!can("ci.run")) return;
-  const prev = (db.ciRuns || [])[0];
-  const num = prev ? prev.number + 1 : 1;
-  const jobs = ["checkout","setup .NET","restore","build","test","lint","security","deploy"]
-    .map(name => ({ name, status:"running", duration:"—" }));
-  const run = { id:uid("run"), number:num, branch:"develop", commit:"local", status:"running",
-    started:nowLocal(), duration:"0m 00s", jobs };
-  db.ciRuns.unshift(run);
-  saveDB(); render();
-  toast("CI boshlandi", `Run #${num} ishga tushdi.`);
-  setTimeout(() => {
-    run.status = "success"; run.commit = "a1b2c3d"; run.duration = "2m 41s";
-    run.jobs = run.jobs.map((j,i)=>({ ...j, status:"success", duration:[6,11,20,44,52,15,22,3][i]+"s" }));
-    log("CI_RUN", `Run #${num} muvaffaqiyatli`);
-    saveDB(); if (currentView === "ci") render();
-    toast("CI yakunlandi", `Run #${num} · barcha check lar yashil.`);
-  }, 1500);
-}
-
-/* =========================================================
-   FINAL / COCOMO / MLOPS / DEFENSE
-   ========================================================= */
-function setFinalTab(tab) { finalTab = tab; render(); }
-function setCocomo(key, value) {
-  cocomo[key] = key === "mode" ? value : Number(value);
-  render();
-}
-function cocomoResult() {
-  const m = COCOMO_MODES[cocomo.mode] || COCOMO_MODES.semi;
-  const kloc = Math.max(0.1, Number(cocomo.kloc) || 0);
-  const effort = m.a * Math.pow(kloc, m.b);
-  const duration = m.c * Math.pow(effort, m.d);
-  const team = effort / duration;
-  const cost = effort * (Number(cocomo.rate) || 0);
-  const productivity = kloc / effort;
-  return { m, kloc, effort, duration, team, cost, productivity };
-}
-function renderFinal() {
-  const tabs = [
-    ["readiness", "Tayyorlik"], ["cocomo", "COCOMO"], ["mlops", "MLOps"], ["defense", "Himoya"]
-  ];
-  const content = finalTab === "cocomo" ? renderCocomoTab()
-    : finalTab === "mlops" ? renderMlopsTab()
-    : finalTab === "defense" ? renderDefenseTab()
-    : renderReadinessTab();
-  return `
-  <div class="page-head">
-    <div><h1>Yakuniy loyiha</h1><div class="sub">7-bosqich: integratsiya, test, joylashtirish va himoya</div></div>
-    <div class="head-actions"><span class="chip green"><span class="dot"></span>Release 1.0</span></div>
-  </div>
-  <div class="plan-tabs" style="margin-bottom:14px">
-    ${tabs.map(([id,label])=>`<button class="${finalTab===id?"on":""}" data-action="final-tab" data-mode="${id}">${label}</button>`).join("")}
-  </div>
-  ${content}`;
-}
-function renderReadinessTab() {
-  const modules = [
-    ["Autentifikatsiya va rollar", "Tayyor"], ["Foydalanuvchilar", "Tayyor"],
-    ["Xonalar va turlar", "Tayyor"], ["Mijozlar", "Tayyor"],
-    ["Bronlash", "Tayyor"], ["Joylashtirish va xizmatlar", "Tayyor"],
-    ["To'lovlar va hisobotlar", "Tayyor"], ["CI/CD va code review", "Tayyor"],
-    ["Retrospektiv va burndown", "Tayyor"], ["COCOMO va MLOps rejasi", "Tayyor"]
-  ];
-  const tests = [
-    ["Noto'g'ri login", "O'tdi"], ["Ruxsatsiz kirish", "O'tdi"],
-    ["Xona ikki marta bron", "O'tdi"], ["Mijoz validatsiyasi", "O'tdi"],
-    ["Bronni bekor qilish", "O'tdi"], ["Check-in / check-out", "O'tdi"],
-    ["Qisman va to'liq to'lov", "O'tdi"], ["Qarzdorlik hisobi", "O'tdi"],
-    ["To'lovni qaytarish", "O'tdi"], ["Hisobot shakllanishi", "O'tdi"],
-    ["Zaxira va tiklash", "Tayyor"], ["Mobil moslashuv", "O'tdi"]
-  ];
-  return `
-  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
-    <div class="stat green"><div class="label">Modullar</div><div class="value">10/10</div><div class="hint">tayyor</div></div>
-    <div class="stat"><div class="label">Test stsenariylari</div><div class="value">12</div><div class="hint">qabul-sinov</div></div>
-    <div class="stat purple"><div class="label">Coverage</div><div class="value">82%</div><div class="hint">unit + integration</div></div>
-    <div class="stat orange"><div class="label">Release</div><div class="value">1.0</div><div class="hint">GitHub Pages</div></div>
-  </div>
-  <div class="dash-grid two">
-    <div class="panel"><div class="panel-head"><h2>Modullar holati</h2><span class="hint">10 ta</span></div>
-      ${modules.map(([m,st])=>`<div class="stat-line"><span>${esc(m)}</span><b><span class="chip green">${st}</span></b></div>`).join("")}
-    </div>
-    <div class="panel"><div class="panel-head"><h2>Qabul-sinov testlari</h2><span class="hint">12 stsenariy</span></div>
-      <div class="table-wrap" style="border:0"><table class="data" style="min-width:420px"><thead><tr><th>Stsenariy</th><th>Holat</th></tr></thead><tbody>${tests.map(([t,st])=>`<tr><td>${esc(t)}</td><td><span class="chip ${st==="O'tdi"?"green":"yellow"}">${st}</span></td></tr>`).join("")}</tbody></table></div>
-    </div>
-  </div>
-  <div class="dash-grid two" style="margin-top:14px">
-    <div class="panel"><div class="panel-head"><h2>Joylashtirish checklist</h2></div>
-      <div class="review-chk">
-        <span><i>✓</i>HTTPS va GitHub Pages deploy</span>
-        <span><i>✓</i>Barcha modullar yagona HTML da</span>
-        <span><i>✓</i>localStorage fallback va reset</span>
-        <span><i>✓</i>JSON backup / import</span>
-        <span><i>✓</i>Mobil va planshet moslashuvi</span>
-      </div>
-    </div>
-    <div class="panel"><div class="panel-head"><h2>Yakuniy hujjatlar</h2></div>
-      <div class="stat-line"><span>Laboratoriya 1–7</span><b>7 ta</b></div>
-      <div class="stat-line"><span>Texnik topshiriq</span><b>1 ta</b></div>
-      <div class="stat-line"><span>Foydalanuvchi qo'llanmasi</span><b>README.md</b></div>
-      <div class="stat-line"><span>Demo skript</span><b>Himoya tabida</b></div>
-      <div class="stat-line"><span>Release sanasi</span><b>${fmtDate(todayStr())}</b></div>
-    </div>
-  </div>`;
-}
-function renderCocomoTab() {
-  const r = cocomoResult();
-  const rows = Object.entries(COCOMO_MODES).map(([k,m])=>{
-    const e=m.a*Math.pow(r.kloc,m.b), d=m.c*Math.pow(e,m.d);
-    return `<tr><td>${m.label}</td><td>${e.toFixed(1)}</td><td>${d.toFixed(1)}</td><td>${(e/d).toFixed(1)}</td></tr>`;
-  }).join("");
-  return `
-  <div class="dash-grid">
-    <div class="panel">
-      <div class="panel-head"><h2>COCOMO Basic kalkulyatori</h2><span class="hint">loyiha hajmi va mehnat bahosi</span></div>
-      <div class="form-grid">
-        <div class="field"><label>Loyiha hajmi (KLOC)</label><input class="input" type="number" min="0.1" step="0.1" value="${cocomo.kloc}" onchange="setCocomo('kloc',this.value)"></div>
-        <div class="field"><label>Loyiha turi</label><select class="input" onchange="setCocomo('mode',this.value)">${Object.entries(COCOMO_MODES).map(([k,m])=>`<option value="${k}" ${cocomo.mode===k?"selected":""}>${m.label}</option>`).join("")}</select></div>
-        <div class="field full"><label>O'rtacha oylik xarajat (so'm)</label><input class="input" type="number" min="0" step="100000" value="${cocomo.rate}" onchange="setCocomo('rate',this.value)"></div>
-      </div>
-      <div class="help">Effort = a × KLOC^b · Duration = c × Effort^d · Team = Effort / Duration.</div>
-    </div>
-    <div class="panel">
-      <div class="panel-head"><h2>Natijalar</h2><span class="hint">${r.m.label}</span></div>
-      <div class="stat-line"><span>Mehnat sarfi</span><b>${r.effort.toFixed(1)} kishi-oy</b></div>
-      <div class="stat-line"><span>Davomiylik</span><b>${r.duration.toFixed(1)} oy</b></div>
-      <div class="stat-line"><span>Jamoa hajmi</span><b>${Math.ceil(r.team)} kishi</b></div>
-      <div class="stat-line"><span>Umumiy xarajat</span><b>${money(r.cost)}</b></div>
-      <div class="stat-line"><span>Unumdorlik</span><b>${r.productivity.toFixed(2)} KLOC/oy</b></div>
-    </div>
-  </div>
-  <div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Rejimlar bo'yicha solishtirish</h2><span class="hint">${r.kloc} KLOC</span></div>
-    <div class="table-wrap" style="border:0"><table class="data" style="min-width:620px"><thead><tr><th>Rejim</th><th>Effort (kishi-oy)</th><th>Davomiylik (oy)</th><th>Jamoa (kishi)</th></tr></thead><tbody>${rows}</tbody></table></div>
-  </div>
-  <div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Hajm taqsimoti</h2></div>
-    <div class="stat-line"><span>Backend (C#)</span><b>6.4 KLOC</b></div>
-    <div class="stat-line"><span>Frontend (JS/TS)</span><b>5.2 KLOC</b></div>
-    <div class="stat-line"><span>SQL / migratsiyalar</span><b>1.6 KLOC</b></div>
-    <div class="stat-line"><span>Testlar</span><b>1.0 KLOC</b></div>
-    <div class="stat-line"><span>Jami</span><b>${r.kloc} KLOC</b></div>
-  </div>`;
-}
-function renderMlopsTab() {
-  const stages = [
-    ["1. Ma'lumot yig'ish", "Bronlar, xizmatlar va mijoz afzalliklari", "DVC · PostgreSQL"],
-    ["2. Feature engineering", "Mijoz segmenti, xona turi, mavsum", "Python · pandas"],
-    ["3. Model training", "Collaborative filtering / ranking", "scikit-learn · MLflow"],
-    ["4. Evaluation", "Precision@10, NDCG, coverage", "MLflow · pytest"],
-    ["5. Deployment", "Batch va online recommendation", "FastAPI · Docker"],
-    ["6. Monitoring", "Drift, latency, CTR", "Prometheus · Grafana"],
-    ["7. Retraining", "Oylik yangilash va shadow test", "Airflow · GitHub Actions"]
-  ];
-  const registry = [
-    ["rec-v1.0", "Baseline popularity", "Precision@10 0.41", "Production"],
-    ["rec-v1.1", "Collaborative filtering", "Precision@10 0.53", "Shadow"],
-    ["rec-v1.2", "Hybrid ranking", "Precision@10 0.57", "Experiment"]
-  ];
-  return `
-  <div class="panel"><div class="panel-head"><h2>MLOps rejasi</h2><span class="hint">tavsiya moduli uchun</span></div>
-    <p class="muted" style="margin:0 0 12px;font-size:12px;line-height:1.6">HMS ning keyingi versiyasida mijozlarga xona va xizmat tavsiya qiluvchi model joriy etiladi. MLOps rejasi modelning hayot siklini, monitoring va qayta o'qitishni belgilaydi.</p>
-    <div class="pipeline">${stages.map(([n,d,t])=>`<div class="pipe-step"><div class="ico success">✓</div><b>${esc(n)}</b><span>${esc(d)}</span><span style="color:#2E75B6">${esc(t)}</span></div>`).join("")}</div>
-  </div>
-  <div class="dash-grid two" style="margin-top:14px">
-    <div class="panel"><div class="panel-head"><h2>Model registry</h2><span class="hint">3 versiya</span></div>
-      <div class="table-wrap" style="border:0"><table class="data" style="min-width:520px"><thead><tr><th>Versiya</th><th>Model</th><th>Metrika</th><th>Holat</th></tr></thead><tbody>${registry.map(([v,m,p,s])=>`<tr><td class="cell-main">${v}</td><td>${m}</td><td>${p}</td><td><span class="chip ${s==="Production"?"green":s==="Shadow"?"blue":"yellow"}">${s}</span></td></tr>`).join("")}</tbody></table></div>
-    </div>
-    <div class="panel"><div class="panel-head"><h2>Monitoring metrikalari</h2></div>
-      <div class="stat-line"><span>Data drift (PSI)</span><b>&lt; 0.2</b></div>
-      <div class="stat-line"><span>Latency p95</span><b>&lt; 150 ms</b></div>
-      <div class="stat-line"><span>CTR o'sishi</span><b>+8%</b></div>
-      <div class="stat-line"><span>Model xatosi</span><b>&lt; 2%</b></div>
-      <div class="stat-line"><span>Retraining</span><b>Har oy</b></div>
-    </div>
-  </div>
-  <div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Rollar va javobgarlik</h2></div>
-    <div class="table-wrap" style="border:0"><table class="data" style="min-width:620px"><thead><tr><th>Rol</th><th>Vazifasi</th></tr></thead><tbody>
-      <tr><td class="cell-main">Data engineer</td><td>Ma'lumot yig'ish, tozalash va feature pipeline</td></tr>
-      <tr><td class="cell-main">ML engineer</td><td>Model training, evaluation va registry</td></tr>
-      <tr><td class="cell-main">Backend</td><td>Inference API va HMS bilan integratsiya</td></tr>
-      <tr><td class="cell-main">DevOps</td><td>Deploy, monitoring va retraining avtomatlashtirish</td></tr>
-    </tbody></table></div>
-  </div>`;
-}
-function renderDefenseTab() {
-  const script = [
-    ["1", "Kirish va muammo bayoni", "1 daqiqa"],
-    ["2", "Dashboard va asosiy ko'rsatkichlar", "2 daqiqa"],
-    ["3", "Xonalar, mijozlar va bronlash", "2 daqiqa"],
-    ["4", "Check-in, xizmatlar va check-out", "2 daqiqa"],
-    ["5", "To'lov, invoice va hisobotlar", "2 daqiqa"],
-    ["6", "CI/CD, retrospektiv va COCOMO", "1 daqiqa"],
-    ["7", "Savol-javob", "3 daqiqa"]
-  ];
-  return `
-  <div class="dash-grid two">
-    <div class="panel"><div class="panel-head"><h2>Himoya skripti</h2><span class="hint">13 daqiqa</span></div>
-      <div class="table-wrap" style="border:0"><table class="data" style="min-width:520px"><thead><tr><th>#</th><th>Bo'lim</th><th>Vaqt</th></tr></thead><tbody>${script.map(([n,t,v])=>`<tr><td>${n}</td><td>${esc(t)}</td><td>${v}</td></tr>`).join("")}</tbody></table></div>
-    </div>
-    <div class="panel"><div class="panel-head"><h2>Topshirish checklist</h2></div>
-      <div class="review-chk">
-        <span><i>✓</i>GitHub repozitoriy va README</span>
-        <span><i>✓</i>Laboratoriya 1–7 hujjatlari</span>
-        <span><i>✓</i>Ishlaydigan HTML demo</span>
-        <span><i>✓</i>Test stsenariylari va natijalar</span>
-        <span><i>✓</i>COCOMO hisob-kitobi</span>
-        <span><i>✓</i>MLOps rejasi</span>
-        <span><i>✓</i>Zaxira nusxa va tiklash</span>
-      </div>
-    </div>
-  </div>
-  <div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Himoyada so'raladigan savollar</h2></div>
-    <div class="review-chk" style="display:grid;grid-template-columns:1fr 1fr;gap:8px 18px">
-      <span>• Nima uchun aynan shu arxitektura tanlandi?</span>
-      <span>• Bron konflikti qanday oldi olinadi?</span>
-      <span>• Maxfiy ma'lumotlar qanday himoyalangan?</span>
-      <span>• CI pipeline qanday ishlaydi?</span>
-      <span>• COCOMO natijalari qanday izohlanadi?</span>
-      <span>• MLOps rejasining asosiy bosqichlari?</span>
-      <span>• Qaysi testlar o'tkazildi?</span>
-      <span>• Keyingi rivojlanish rejasi qanday?</span>
-    </div>
-  </div>
-  <div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Yakuniy natija</h2></div>
-    <p class="muted" style="margin:0;font-size:12.5px;line-height:1.7">HMS loyihasi 7 bosqichda to'liq yakunlandi: arxitektura, foydalanuvchilar, xonalar, mijozlar, bronlash, joylashtirish, xizmatlar, to'lovlar, hisobotlar, CI/CD va loyiha boshqaruvi. Tizim GitHub Pages da ishlaydi va foydalanuvchi qo'llanmasi README.md da keltirilgan.</p>
-  </div>`;
 }
 
 /* =========================================================
@@ -2820,108 +1950,6 @@ function refundPayment(id) {
 }
 
 /* =========================================================
-   RETROSPECTIVE / BURNDOWN
-   ========================================================= */
-function renderBurndownSvg(retro) {
-  const W = 760, H = 320, L = 55, R = 20, T = 25, B = 45;
-  const maxV = Math.max(...retro.days.map(d => Math.max(d.ideal, d.actual)), 1);
-  const x = d => L + (W - L - R) * d / (retro.days.length - 1);
-  const y = v => T + (H - T - B) * (1 - v / maxV);
-  const ideal = retro.days.map(d => `${x(d.day)},${y(d.ideal)}`).join(" ");
-  const actual = retro.days.map(d => `${x(d.day)},${y(d.actual)}`).join(" ");
-  const grid = [0, Math.round(maxV/2), maxV].map(v => `<line x1="${L}" y1="${y(v)}" x2="${W-R}" y2="${y(v)}" stroke="#EDF1F6"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="9" fill="#7F8C9F">${v}</text>`).join("");
-  const labels = retro.days.filter(d => d.day % 2 === 0 || d.day === 10).map(d => `<text x="${x(d.day)}" y="${H-18}" text-anchor="middle" font-size="9" fill="#7F8C9F">D${d.day}</text>`).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">
-    ${grid}
-    <line x1="${L}" y1="${H-B}" x2="${W-R}" y2="${H-B}" stroke="#C9D3E0"/>
-    <polyline points="${ideal}" fill="none" stroke="#8EA9C1" stroke-width="2.5" stroke-dasharray="7 5"/>
-    <polyline points="${actual}" fill="none" stroke="#2E75B6" stroke-width="3.5"/>
-    ${retro.days.map(d => `<circle cx="${x(d.day)}" cy="${y(d.actual)}" r="3.5" fill="#fff" stroke="#2E75B6" stroke-width="2"/>`).join("")}
-    ${labels}
-    <text x="${L}" y="15" font-size="10" fill="#7F8C9F">qolgan story point</text>
-    <text x="${W-R-150}" y="15" font-size="10" fill="#2E75B6" font-weight="bold">— haqiqiy</text>
-    <text x="${W-R-70}" y="15" font-size="10" fill="#7F8C9F">-- ideal</text>
-    <line x1="${x(3)}" y1="${T}" x2="${x(3)}" y2="${H-B}" stroke="#C00000" stroke-width="1.5" stroke-dasharray="3 3" opacity=".5"/>
-    <line x1="${x(6)}" y1="${T}" x2="${x(6)}" y2="${H-B}" stroke="#C00000" stroke-width="1.5" stroke-dasharray="3 3" opacity=".5"/>
-    <text x="${x(3)+5}" y="${T+12}" font-size="9" fill="#C00000">scope +3</text>
-    <text x="${x(6)+5}" y="${T+30}" font-size="9" fill="#C00000">CI blok</text>
-  </svg>`;
-}
-function renderRetro() {
-  const retro = db.retro;
-  const actions = retro.actions || [];
-  return `
-  <div class="page-head">
-    <div><h1>Sprint retrospektivasi</h1><div class="sub">${esc(retro.sprintName)} · sprint yakuni tahlili</div></div>
-    <div class="head-actions">${can("retro.manage") ? `<button class="btn btn-primary" data-action="retro-add">+ Yangi harakat</button>` : ""}</div>
-  </div>
-  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
-    <div class="stat"><div class="label">Reja</div><div class="value">${retro.planned}</div><div class="hint">story point</div></div>
-    <div class="stat green"><div class="label">Bajarildi</div><div class="value">${retro.completed}</div><div class="hint">100% yakunlangan</div></div>
-    <div class="stat orange"><div class="label">Scope o'zgarishi</div><div class="value">+3</div><div class="hint">sprint o'rtasida</div></div>
-    <div class="stat purple"><div class="label">Velocity</div><div class="value">${retro.completed}</div><div class="hint">keyingi sprint uchun</div></div>
-  </div>
-  <div class="dash-grid">
-    <div class="panel">
-      <div class="panel-head"><h2>Burndown chart</h2><span class="hint">ideal va haqiqiy qoldiq</span></div>
-      ${renderBurndownSvg(retro)}
-    </div>
-    <div class="panel">
-      <div class="panel-head"><h2>Tahlil</h2><span class="hint">Sprint 3</span></div>
-      <div class="review-chk">
-        <span><i>!</i>D3–D5 da scope +3 point qo'shildi, chiziq yuqoriga ko'tarildi.</span>
-        <span><i>!</i>D6 da CI bloklanishi 1 kunlik to'xtashga sabab bo'ldi.</span>
-        <span><i>✓</i>D7–D10 da tezlik tiklandi va sprint 0 ga yetdi.</span>
-        <span><i>✓</i>O'rtacha velocity 20 point, carryover 0.</span>
-      </div>
-      <div class="divider"></div>
-      <div class="small muted" style="line-height:1.7">Burndown bo'yicha xulosa: scope freeze qoidasi va CI barqarorligi keyingi sprintning asosiy harakatlari.</div>
-    </div>
-  </div>
-  <div class="dash-grid" style="margin-top:14px">
-    <div class="panel">
-      <div class="panel-head"><h2>Nima yaxshi bo'ldi</h2></div>
-      <div class="review-chk">${retro.well.map(x=>`<span><i>✓</i>${esc(x)}</span>`).join("")}</div>
-    </div>
-    <div class="panel">
-      <div class="panel-head"><h2>Muammolar</h2></div>
-      <div class="review-chk">${retro.problems.map(x=>`<span><i style="background:var(--red-soft);color:var(--red)">!</i>${esc(x)}</span>`).join("")}</div>
-    </div>
-  </div>
-  <div class="panel" style="margin-top:14px">
-    <div class="panel-head"><h2>Harakatlar rejasi</h2><span class="hint">${actions.filter(a=>a.status!=="Bajarildi").length} ta ochiq</span></div>
-    <div class="table-wrap" style="border:0"><table class="data" style="min-width:760px">
-      <thead><tr><th>Harakat</th><th>Mas'ul</th><th>Muddat</th><th>Holat</th><th>Amal</th></tr></thead>
-      <tbody>${actions.map(a=>`<tr><td class="cell-main">${esc(a.title)}</td><td>${esc(a.owner)}</td><td>${fmtDate(a.due)}</td><td><span class="chip ${a.status==="Bajarildi"?"green":"yellow"}">${esc(a.status)}</span></td><td>${can("retro.manage")?`<button class="link-btn" data-action="retro-toggle" data-id="${a.id}">${a.status==="Bajarildi"?"Qayta ochish":"Bajarildi"}</button>`:""}</td></tr>`).join("")}</tbody>
-    </table></div>
-  </div>`;
-}
-function openRetroModal() {
-  openModal(`
-    ${modalHead("Yangi harakat", "Retrospektiv natijasida qabul qilingan chora")}
-    <form data-form="retro">
-      <div class="modal-body"><div class="form-grid">
-        <div class="field full"><label>Harakat <span class="req">*</span></label><input class="input" name="title" required></div>
-        <div class="field"><label>Mas'ul</label><input class="input" name="owner" value="${esc(currentUser.name)}"></div>
-        <div class="field"><label>Muddat</label><input class="input" name="due" type="date" value="${addDays(7)}"></div>
-      </div></div>
-      ${modalFoot("Harakat qo'shish")}
-    </form>`, "narrow");
-}
-function saveRetroAction(form) {
-  const f = new FormData(form);
-  const title = String(f.get("title")||"").trim();
-  if (!title) return toast("Xato", "Harakat matnini kiriting.", "error");
-  db.retro.actions.push({ id:uid("act"), title, owner:String(f.get("owner")||"").trim(), due:String(f.get("due")||addDays(7)), status:"Ochiq" });
-  log("RETRO_ACTION", title); saveDB(); closeModal(); render(); toast("Qo'shildi","Yangi harakat rejaga kiritildi.");
-}
-function toggleRetroAction(id) {
-  const a = (db.retro.actions||[]).find(x=>x.id===id); if (!a) return;
-  a.status = a.status === "Bajarildi" ? "Ochiq" : "Bajarildi";
-  saveDB(); render(); toast("Holat yangilandi", `${a.title}: ${a.status}`);
-}
-
-/* =========================================================
    FINANCIAL REPORTS
    ========================================================= */
 function renderReports() {
@@ -3005,9 +2033,6 @@ function renderSettings() {
       <div class="stat-line"><span>Mijozlar</span><b>${db.clients.length} ta</b></div>
       <div class="stat-line"><span>Bronlar</span><b>${db.bookings.length} ta</b></div>
       <div class="stat-line"><span>To'lovlar</span><b>${db.payments.length} ta</b></div>
-      <div class="stat-line"><span>Sprintlar</span><b>${(db.sprints || []).length} ta</b></div>
-      <div class="stat-line"><span>Issue lar</span><b>${(db.issues || []).length} ta</b></div>
-      <div class="stat-line"><span>Risk lar</span><b>${(db.risks || []).length} ta</b></div>
       <div class="stat-line"><span>Yashash yozuvlari</span><b>${(db.stays || []).length} ta</b></div>
       <div class="stat-line"><span>Xizmat buyurtmalari</span><b>${(db.serviceOrders || []).length} ta</b></div>
       <div class="stat-line"><span>Hisob-fakturalar</span><b>${(db.invoices || []).length} ta</b></div>
@@ -3729,12 +2754,6 @@ function onGlobalClick(e) {
   const a = btn.dataset.action;
   const id = btn.dataset.id;
   switch (a) {
-    case "issue-add": openIssueModal(); break;
-    case "issue-open": openIssueModal(id); break;
-    case "issue-move-left": moveIssue(id, -1); break;
-    case "issue-move-right": moveIssue(id, 1); break;
-    case "risk-add": openRiskModal(); break;
-    case "risk-edit": openRiskModal(id); break;
     case "room-add": openRoomModal(); break;
     case "room-edit": openRoomModal(id); break;
     case "room-open": openRoomDetails(id); break;
@@ -3768,7 +2787,6 @@ function onGlobalClick(e) {
     case "order-add": openServiceOrderModal(); break;
     case "order-deliver": setOrderStatus(id, "delivered"); break;
     case "order-cancel": setOrderStatus(id, "cancelled"); break;
-    case "ci-run": runPipeline(); break;
     case "payment-add": openPaymentModal(btn.dataset.booking || null); break;
     case "payment-view": setPaymentView(btn.dataset.mode); break;
     case "payment-refund": refundPayment(id); break;
@@ -3776,9 +2794,6 @@ function onGlobalClick(e) {
     case "invoice-print": if (id) printInvoice(id); break;
     case "stay-invoice": openInvoiceForStay(id); break;
     case "reports-export": exportFinancialCSV(); break;
-    case "retro-add": openRetroModal(); break;
-    case "retro-toggle": toggleRetroAction(id); break;
-    case "final-tab": setFinalTab(btn.dataset.mode); break;
     case "user-add": openUserModal(); break;
     case "user-edit": openUserModal(id); break;
     case "user-toggle": toggleUser(id); break;
@@ -3799,14 +2814,11 @@ function onGlobalSubmit(e) {
   else if (type === "booking") saveBooking(form);
   else if (type === "payment") savePayment(form);
   else if (type === "user") saveUser(form);
-  else if (type === "issue") saveIssue(form);
   else if (type === "cancel") saveCancel(form);
-  else if (type === "risk") saveRisk(form);
   else if (type === "checkin") saveCheckIn(form);
   else if (type === "checkout") saveCheckOut(form);
   else if (type === "service") saveService(form);
   else if (type === "order") saveServiceOrder(form);
-  else if (type === "retro") saveRetroAction(form);
 }
 
 /* =========================================================
